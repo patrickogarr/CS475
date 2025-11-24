@@ -8,8 +8,6 @@ var hbs = require('hbs');
 // ROUTERS (all from app_server)
 var indexRouter = require('./app_server/routes/index');
 var travelRouter = require('./app_server/routes/travel');
-// if you still have users, you can keep this too:
-// var usersRouter = require('./app_server/routes/users');
 
 var app = express();
 
@@ -29,8 +27,6 @@ app.use(express.static(path.join(__dirname, 'public')));
 // ROUTES
 app.use('/', indexRouter);
 app.use('/travel', travelRouter);
-// if you keep usersRouter, add:
-// app.use('/users', usersRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
